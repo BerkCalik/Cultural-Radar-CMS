@@ -1,0 +1,6 @@
+.agents
+.next
+build
+coverage
+node_modules
+out
